@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>FitAI - Progress</title>
+
+    <link
+        rel="stylesheet"
+        href="css/progress.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        Fit<span>AI</span> 💪
+    </div>
+
+    <a href="dashboard.html">
+        ← Dashboard
+    </a>
+
+</header>
+
+
+<main class="container">
+
+    <section class="title">
+
+        <h1>
+            Your Progress 📈
+        </h1>
+
+        <p>
+            Track your fitness journey with FitAI.
+        </p>
+
+    </section>
+
+
+    <!-- STAT CARDS -->
+
+    <section class="stats">
+
+        <div class="card">
+
+            <div class="icon">
+                🏋️
+            </div>
+
+            <h2 id="totalWorkouts">
+                0
+            </h2>
+
+            <p>
+                Workouts Completed
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">
+                🔥
+            </div>
+
+            <h2 id="currentStreak">
+                0
+            </h2>
+
+            <p>
+                Current Streak
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">
+                💪
+            </div>
+
+            <h2 id="exercisesCompleted">
+                0
+            </h2>
+
+            <p>
+                Exercises Completed
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- WEEKLY PROGRESS -->
+
+    <section class="progress-card">
+
+        <div class="progress-heading">
+
+            <h2>
+                Weekly Progress
+            </h2>
+
+            <strong id="weeklyPercentage">
+                0%
+            </strong>
+
+        </div>
+
+
+        <div class="progress-bar">
+
+            <div
+                id="weeklyBar"
+                class="progress-fill">
+            </div>
+
+        </div>
+
+        <p>
+            Keep going! Complete your workouts
+            consistently.
+        </p>
+
+    </section>
+
+
+    <!-- MOTIVATION -->
+
+    <section class="motivation">
+
+        <h2>
+            Keep Going! 🔥
+        </h2>
+
+        <p id="motivationText">
+            Complete your workout today
+            to start your streak.
+        </p>
+
+    </section>
+
+</main>
+
+
+<script src="js/progress.js"></script>
+
+</body>
+
+</html>

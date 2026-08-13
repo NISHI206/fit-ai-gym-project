@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>FitAI - Workout Plan</title>
+
+    <link rel="stylesheet"
+        href="css/workout.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="workout-header">
+
+        <div class="logo">
+            Fit<span>AI</span> 💪
+        </div>
+
+        <a href="dashboard.html"
+            class="back-btn">
+            ← Dashboard
+        </a>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="workout-container">
+
+
+        <!-- PAGE TITLE -->
+
+        <section class="page-title">
+
+            <h1>
+                Your Personalized Workout Plan
+            </h1>
+
+            <p>
+                Your workout plan is created based
+                on your fitness goal and fitness level.
+            </p>
+
+        </section>
+
+
+        <!-- ================= USER SUMMARY ================= -->
+
+        <section class="user-summary">
+
+            <div class="summary-item">
+
+                <h4>Goal</h4>
+
+                <p id="userGoal">
+                    Loading...
+                </p>
+
+            </div>
+
+
+            <div class="summary-item">
+
+                <h4>Fitness Level</h4>
+
+                <p id="userLevel">
+                    Loading...
+                </p>
+
+            </div>
+
+
+            <div class="summary-item">
+
+                <h4>Workout Days</h4>
+
+                <p id="userDays">
+                    Loading...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WORKOUT PLAN ================= -->
+
+        <section
+            id="workoutGrid"
+            class="workout-grid">
+
+            <!-- JavaScript workout cards
+                 yahan automatically add karega -->
+
+            <div class="loading">
+
+                Loading your personalized
+                workout plan...
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= START BUTTON ================= -->
+
+   <a
+    href="workout-log.html"
+    class="start-workout">
+    🏋️ Start Today's Workout
+   </a>
+
+
+    </main>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/workout.js"></script>
+
+</body>
+
+</html>

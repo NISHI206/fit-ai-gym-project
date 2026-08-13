@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitAI Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                FitAI 💪
+            </div>
+
+            <nav>
+
+                <a href="dashboard.html" class="active">
+                    🏠 Dashboard
+                </a>
+
+                <a href="workout.html">
+                    🏋️ Workout
+                </a>
+
+                <a href="progress.html">
+                    📊 Progress
+                </a>
+
+                <a href="diet.html">
+                    🥗 Nutrition
+                </a>
+
+                <a href="recommendation.html">
+                    🤖 AI Recommendation
+                </a>
+
+                <a href="streak.html">
+                    🔥 Streak
+                </a>
+
+                <a href="final-dashboard.html">
+                    🏆 Final Dashboard
+                </a>
+
+            </nav>
+
+            <button id="logoutBtn" class="logout">
+                Logout
+            </button>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <div class="topbar">
+
+                <div>
+
+                    <h1 id="welcomeText">
+                        Welcome back! 👋
+                    </h1>
+
+                    <p>
+                        Here's your fitness overview.
+                    </p>
+
+                </div>
+
+                <div class="profile-icon">
+                    👤
+                </div>
+
+            </div>
+
+            <!-- Stats -->
+
+            <section class="stats">
+
+                <div class="card">
+
+                    <div class="card-icon">
+                        ⚖️
+                    </div>
+
+                    <div>
+                        <p>Weight</p>
+                        <h2 id="weight">--</h2>
+                        <span>kg</span>
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <div class="card-icon">
+                        📏
+                    </div>
+
+                    <div>
+                        <p>Height</p>
+                        <h2 id="height">--</h2>
+                        <span>cm</span>
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <div class="card-icon">
+                        ❤️
+                    </div>
+
+                    <div>
+                        <p>BMI</p>
+                        <h2 id="bmi">--</h2>
+                        <span id="bmiStatus"></span>
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <div class="card-icon">
+                        🎯
+                    </div>
+
+                    <div>
+                        <p>Workout Days</p>
+                        <h2 id="workoutDays">--</h2>
+                        <span>days/week</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Profile -->
+
+            <section class="content-grid">
+
+                <div class="profile-card">
+
+                    <h2>Your Fitness Profile</h2>
+
+                    <div class="profile-row">
+                        <span>Goal</span>
+                        <strong id="goal">--</strong>
+                    </div>
+
+                    <div class="profile-row">
+                        <span>Fitness Level</span>
+                        <strong id="fitnessLevel">--</strong>
+                    </div>
+
+                    <div class="profile-row">
+                        <span>Age</span>
+                        <strong id="age">--</strong>
+                    </div>
+
+                </div>
+
+                <div class="workout-card">
+
+                    <h2>Today's Workout 🏋️</h2>
+
+                    <p class="workout-title">
+                        Personalized Workout
+                    </p>
+
+                    <p id="todayWorkout">
+                        Your workout plan will appear here.
+                    </p>
+
+                    <button onclick="goToWorkout()">
+                        View Workout →
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- AI Recommendation -->
+
+            <section class="ai-card">
+
+                <div class="ai-icon">
+                    🤖
+                </div>
+
+                <div>
+
+                    <h2>
+                        AI Recommendation
+                    </h2>
+
+                    <p id="aiRecommendation">
+                        Analyzing your fitness profile...
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

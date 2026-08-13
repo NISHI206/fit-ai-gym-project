@@ -1,0 +1,397 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #f4f7ff;
+
+    color: #172033;
+
+    min-height: 100vh;
+
+}
+
+
+/* ================= HEADER ================= */
+
+.logger-header {
+
+    background:
+        linear-gradient(
+            135deg,
+            #16254b,
+            #2858c7
+        );
+
+    color: white;
+
+    padding: 25px 7%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+.logo {
+
+    font-size: 27px;
+
+    font-weight: bold;
+
+}
+
+
+.logo span {
+
+    color: #ffd54f;
+
+}
+
+
+.back-btn {
+
+    text-decoration: none;
+
+    color: white;
+
+    background:
+        rgba(255,255,255,0.15);
+
+    padding: 10px 18px;
+
+    border-radius: 8px;
+
+}
+
+
+/* ================= MAIN ================= */
+
+.logger-container {
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 40px auto;
+
+}
+
+
+/* ================= TITLE ================= */
+
+.page-title {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+}
+
+
+.page-title h1 {
+
+    font-size: 34px;
+
+    color: #172b63;
+
+    margin-bottom: 10px;
+
+}
+
+
+.page-title p {
+
+    color: #6c7485;
+
+    font-size: 16px;
+
+}
+
+
+/* ================= PROGRESS ================= */
+
+.progress-box {
+
+    background: white;
+
+    padding: 22px;
+
+    border-radius: 15px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,0.08);
+
+}
+
+
+.progress-info {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 12px;
+
+}
+
+
+.progress-info strong {
+
+    color: #2458d6;
+
+}
+
+
+.progress-bar {
+
+    height: 12px;
+
+    background: #e7ebf3;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+}
+
+
+.progress-fill {
+
+    height: 100%;
+
+    width: 0%;
+
+    background: #2864e8;
+
+    border-radius: 20px;
+
+    transition: width 0.3s ease;
+
+}
+
+
+/* ================= EXERCISE LIST ================= */
+
+.exercise-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+
+/* ================= EXERCISE CARD ================= */
+
+.exercise-card {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    box-shadow:
+        0 5px 18px
+        rgba(0,0,0,0.07);
+
+    transition: 0.3s;
+
+}
+
+
+.exercise-card.completed {
+
+    background: #eef7ef;
+
+}
+
+
+/* ================= CHECKBOX ================= */
+
+.exercise-check {
+
+    width: 25px;
+
+    height: 25px;
+
+    cursor: pointer;
+
+    accent-color: #2864e8;
+
+}
+
+
+/* ================= INFO ================= */
+
+.exercise-info {
+
+    flex: 1;
+
+}
+
+
+.exercise-info h3 {
+
+    font-size: 18px;
+
+    color: #202b42;
+
+    margin-bottom: 6px;
+
+}
+
+
+.exercise-info p {
+
+    color: #747c8d;
+
+    font-size: 14px;
+
+}
+
+
+/* ================= STATUS ================= */
+
+.exercise-status {
+
+    font-size: 13px;
+
+    color: #7a8190;
+
+}
+
+
+.completed .exercise-status {
+
+    color: #218838;
+
+    font-weight: bold;
+
+}
+
+
+/* ================= SAVE ================= */
+
+.save-btn {
+
+    width: 100%;
+
+    margin-top: 30px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #2864e8;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.save-btn:hover {
+
+    background: #174fc8;
+
+}
+
+
+/* ================= SUCCESS ================= */
+
+.success-message {
+
+    text-align: center;
+
+    margin-top: 18px;
+
+    color: #218838;
+
+    font-weight: bold;
+
+}
+
+
+/* ================= LOADING ================= */
+
+.loading {
+
+    background: white;
+
+    padding: 40px;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    color: #6c7485;
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+    .logger-header {
+
+        padding: 20px;
+
+    }
+
+    .logger-container {
+
+        width: 94%;
+
+    }
+
+    .page-title h1 {
+
+        font-size: 28px;
+
+    }
+
+    .exercise-card {
+
+        padding: 15px;
+
+    }
+
+    .exercise-info h3 {
+
+        font-size: 16px;
+
+    }
+
+}
